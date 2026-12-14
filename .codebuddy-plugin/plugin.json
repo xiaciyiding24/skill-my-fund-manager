@@ -1,0 +1,75 @@
+{
+  "name": "my-fund-manager",
+  "expertType": "agent",
+  "agentName": "my-fund-manager",
+  "version": "6.3.0",
+  "description": "Distill and replicate fund managers' investment styles with 99 built-in profiles and a 4,418-manager market index: roster, holdings, performance, first-person Q&A, risk analytics, read-only MCP tools and export. (99 位经理画像 + 4418 人索引；规则/LLM 双引擎蒸馏 + 只读 MCP)",
+  "author": {
+    "name": "Skill of Me",
+    "email": "openworkbuddy@tencent.com"
+  },
+  "agents": [
+    "./agents/my-fund-manager.md"
+  ],
+  "homepage": "https://open.workbuddy.cn/docs/expert",
+  "license": "MIT",
+  "keywords": [
+    "fund manager",
+    "investment style",
+    "top holdings",
+    "基金经理",
+    "投资风格",
+    "十大重仓",
+    "话术复刻"
+  ],
+  "displayName": {
+    "en": "Fund Manager Replicator",
+    "zh": "基金经理风格复刻师"
+  },
+  "profession": {
+    "en": "Fund Manager Style Analyst",
+    "zh": "基金经理投资风格分析师"
+  },
+  "displayDescription": {
+    "en": "Distill fund managers' style DNA, signature holdings and rhetoric from 99 built-in profiles; answer in their voice, analyze products and build style-matched portfolios.",
+    "zh": "覆盖公募私募基金经理，蒸馏投资风格、十大重仓与标志性话术，以经理口吻答疑并复刻策略。"
+  },
+  "categoryId": "08-FinanceInvestment",
+  "defaultInitPrompt": {
+    "zh": "导入知名基金经理种子库，看看张坤的投资风格与十大重仓",
+    "en": "Import the fund manager seed library and review Zhang Kun's investment style and top holdings"
+  },
+  "disclaimer": {
+    "zh": "本技能是投资风格研究与辅助参考工具，所有内容不构成投资建议、买卖推荐或收益承诺，不预测市场点位。内置画像为公开资料提炼，不是实时持仓；历史业绩不代表未来表现。基金投资有风险，实际决策请咨询持牌机构并阅读基金法律文件。",
+    "en": "This skill is an investment-style research and reference tool. Nothing here constitutes investment advice, a buy/sell recommendation or a return promise, and it does not forecast market levels. Built-in profiles are distilled from public sources and are not live holdings; past performance does not predict future results. Fund investing carries risk - consult a licensed adviser and read the fund's legal documents before deciding."
+  },
+  "plugin": "my-fund-manager",
+  "tags": [
+    {
+      "en": "Investment Style",
+      "zh": "投资风格"
+    },
+    {
+      "en": "Manager Research",
+      "zh": "经理研究"
+    },
+    {
+      "en": "Portfolio Analysis",
+      "zh": "组合分析"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "导入知名基金经理种子库，看看张坤的投资风格与十大重仓",
+      "en": "Import the fund manager seed library and review Zhang Kun's investment style and top holdings"
+    },
+    {
+      "zh": "用萧楠的口吻分析消费行业和他的持仓逻辑",
+      "en": "In Xiao Nan's voice, analyze the consumer sector and his portfolio logic"
+    },
+    {
+      "zh": "对比张坤、谢治宇、朱少醒的风格与风险指标",
+      "en": "Compare Zhang Kun, Xie Zhiyu and Zhu Shaoxing on style and risk metrics"
+    }
+  ]
+}

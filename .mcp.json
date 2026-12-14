@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "my-fund-manager": {
+      "command": "python",
+      "args": ["-B", "scripts/mcp_server.py"],
+      "x-workbuddy": {
+        "displayName": {
+          "zh": "我的基金经理",
+          "en": "My Fund Manager"
+        },
+        "description": {
+          "zh": "只读访问基金经理种子库、跟踪名单、风格对比与量化指标。",
+          "en": "Read-only access to manager profiles, roster, style comparison and risk metrics."
+        }
+      }
+    }
+  }
+}
