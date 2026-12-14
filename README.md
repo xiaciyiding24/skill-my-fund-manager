@@ -31,6 +31,8 @@
 
 [![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/skill-my-fund-manager/releases/latest/download/skill-my-fund-manager.zip) [![全部技能 / Skill hub](https://img.shields.io/badge/全部技能-Skill_Hub-24292f?style=for-the-badge)](https://github.com/xiaciyiding24/xiaciyiding24)
 
+⭐ [喜欢就点个 Star / Star this repo](https://github.com/xiaciyiding24/skill-my-fund-manager/stargazers) — 你的 Star 会帮助更多人发现这个 Skill。/ Your star helps more people discover it.
+
 **手动安装 / Manual install：**
 
 ```bash
