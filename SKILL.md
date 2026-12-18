@@ -17,6 +17,7 @@ updated: 2026-12-14
 category: finance
 allowed-tools: ["Bash", "Read", "Write", "Edit", "Grep", "Glob", "WebSearch", "WebFetch"]
 user-invocable: true
+license: MIT
 ---
 
 # 我的基金经理 Skill
