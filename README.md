@@ -533,6 +533,6 @@ The artifact is named `my-fund-manager-v<version>.zip`; see the printed terminal
 
 ## License / 许可
 
-MIT © 2026 xiaciyiding24 · 见 [LICENSE](LICENSE)。
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
 
 <p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
