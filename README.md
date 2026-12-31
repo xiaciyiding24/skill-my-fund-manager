@@ -1,5 +1,5 @@
 # skill-my-fund-manager
-**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/skill-my-fund-manager/releases/latest/download/skill-my-fund-manager.zip) · [All 29 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
+**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/skill-my-fund-manager/releases/latest/download/skill-my-fund-manager.zip) · [All 30 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
 
 <a id="top"></a>
 
